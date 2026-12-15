@@ -1,13 +1,10 @@
 <h1 align="center">
-  <img src="https://qxstary.github.io/FoundLine/assets/symbol.svg" width="27" alt=""> FoundLine
+  <img src="https://qxstary.github.io/FoundLine/assets/symbol.svg" width="24" alt=""> FoundLine: Closed-Loop 3D Line Mapping<br>
+  with Foundation-Model Priors [AAAI 2027]
 </h1>
 
 <p align="center">
-  <strong>Closed-Loop 3D Line Mapping with Foundation-Model Priors</strong>
-</p>
-
-<p align="center">
-  <a href="https://qxstary.github.io/FoundLine/"><img src="https://img.shields.io/badge/AAAI_2027-Project_Page_%E2%86%97-b7480e?style=for-the-badge&amp;labelColor=10263f" alt="AAAI 2027 · Project Page"></a>
+  <a href="https://qxstary.github.io/FoundLine/"><img src="https://img.shields.io/badge/Project_Page-Website-26845b?logo=googlechrome&amp;logoColor=white" alt="Project Page"></a>
 </p>
 
 ## Pipeline
